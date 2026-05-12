@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E844FB6C2FB1EBA300927AE0 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = E844FB6B2FB1EBA300927AE0 /* Lottie */; };
+		E844FB7B2FB1EED400927AE0 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = E844FB7A2FB1EED400927AE0 /* GoogleSignIn */; };
+		E844FB7D2FB1EF4400927AE0 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = E844FB7C2FB1EF4400927AE0 /* FirebaseCore */; };
+		E844FB992FB1FBEE00927AE0 /* SocketIO in Frameworks */ = {isa = PBXBuildFile; productRef = E844FB982FB1FBEE00927AE0 /* SocketIO */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		E844FB2D2FB1D88100927AE0 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -29,9 +36,22 @@
 		E844FB362FB1D88100927AE0 /* ChatAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ChatAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E844FB942FB1F2CD00927AE0 /* Exceptions for "ChatApp" folder in "ChatApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E844FB1E2FB1D88000927AE0 /* ChatApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		E844FB212FB1D88000927AE0 /* ChatApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E844FB942FB1F2CD00927AE0 /* Exceptions for "ChatApp" folder in "ChatApp" target */,
+			);
 			path = ChatApp;
 			sourceTree = "<group>";
 		};
@@ -52,6 +72,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E844FB6C2FB1EBA300927AE0 /* Lottie in Frameworks */,
+				E844FB992FB1FBEE00927AE0 /* SocketIO in Frameworks */,
+				E844FB7D2FB1EF4400927AE0 /* FirebaseCore in Frameworks */,
+				E844FB7B2FB1EED400927AE0 /* GoogleSignIn in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +102,7 @@
 				E844FB212FB1D88000927AE0 /* ChatApp */,
 				E844FB2F2FB1D88100927AE0 /* ChatAppTests */,
 				E844FB392FB1D88100927AE0 /* ChatAppUITests */,
+				E844FB6A2FB1EBA300927AE0 /* Frameworks */,
 				E844FB202FB1D88000927AE0 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +115,13 @@
 				E844FB362FB1D88100927AE0 /* ChatAppUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E844FB6A2FB1EBA300927AE0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -112,6 +144,10 @@
 			);
 			name = ChatApp;
 			packageProductDependencies = (
+				E844FB6B2FB1EBA300927AE0 /* Lottie */,
+				E844FB7A2FB1EED400927AE0 /* GoogleSignIn */,
+				E844FB7C2FB1EF4400927AE0 /* FirebaseCore */,
+				E844FB982FB1FBEE00927AE0 /* SocketIO */,
 			);
 			productName = ChatApp;
 			productReference = E844FB1F2FB1D88000927AE0 /* ChatApp.app */;
@@ -195,6 +231,12 @@
 			);
 			mainGroup = E844FB162FB1D88000927AE0;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E844FB692FB1EB7D00927AE0 /* XCRemoteSwiftPackageReference "lottie-ios" */,
+				E844FB782FB1EE1300927AE0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				E844FB792FB1EEBB00927AE0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				E844FB972FB1FBD400927AE0 /* XCRemoteSwiftPackageReference "socket" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E844FB202FB1D88000927AE0 /* Products */;
 			projectDirPath = "";
@@ -397,6 +439,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ChatApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -428,6 +471,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ChatApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -570,6 +614,64 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E844FB692FB1EB7D00927AE0 /* XCRemoteSwiftPackageReference "lottie-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-ios";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.6.0;
+			};
+		};
+		E844FB782FB1EE1300927AE0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
+		E844FB792FB1EEBB00927AE0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.13.0;
+			};
+		};
+		E844FB972FB1FBD400927AE0 /* XCRemoteSwiftPackageReference "socket" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/socketio/socket.io-client-swift";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E844FB6B2FB1EBA300927AE0 /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E844FB692FB1EB7D00927AE0 /* XCRemoteSwiftPackageReference "lottie-ios" */;
+			productName = Lottie;
+		};
+		E844FB7A2FB1EED400927AE0 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E844FB782FB1EE1300927AE0 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		E844FB7C2FB1EF4400927AE0 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E844FB792FB1EEBB00927AE0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		E844FB982FB1FBEE00927AE0 /* SocketIO */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E844FB972FB1FBD400927AE0 /* XCRemoteSwiftPackageReference "socket" */;
+			productName = SocketIO;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E844FB172FB1D88000927AE0 /* Project object */;
 }
